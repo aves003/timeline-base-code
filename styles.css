@@ -431,6 +431,16 @@ footer {
     font-size: 0.95em;
 }
 
+footer p {
+    margin-bottom: 8px;
+}
+
+.team-names {
+    color: #6366F1;
+    font-weight: 700;
+    font-size: 1.05em;
+}
+
 /* Articles Page Styles */
 .articles-controls {
     margin-bottom: 40px;
