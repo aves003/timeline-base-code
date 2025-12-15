@@ -6,7 +6,7 @@ const articlesData = [
         field: "marketing",
         date: "2024-11-15",
         excerpt: "Explore how artificial intelligence is transforming the way businesses approach digital marketing, from predictive analytics to personalized customer experiences.",
-        url: "#",
+        url: "https://www.salesforce.com/blog/ai-marketing/",
         author: "Marketing Team"
     },
     {
@@ -15,7 +15,7 @@ const articlesData = [
         field: "accounting",
         date: "2024-11-10",
         excerpt: "Discover how AI-powered accounting systems are streamlining financial processes, reducing errors, and providing real-time insights for businesses of all sizes.",
-        url: "#",
+        url: "https://www.accountingtoday.com/list/how-ai-is-transforming-accounting",
         author: "Accounting Team"
     },
     {
@@ -24,7 +24,7 @@ const articlesData = [
         field: "finance",
         date: "2024-11-05",
         excerpt: "Learn about the latest AI algorithms that are reshaping investment strategies, risk assessment, and portfolio management in the financial sector.",
-        url: "#",
+        url: "https://www.forbes.com/advisor/investing/ai-investing/",
         author: "Finance Team"
     },
     {
@@ -33,7 +33,7 @@ const articlesData = [
         field: "marketing",
         date: "2024-10-28",
         excerpt: "An in-depth look at how AI chatbots are enhancing customer engagement, providing 24/7 support, and improving conversion rates for marketing campaigns.",
-        url: "#",
+        url: "https://www.hubspot.com/products/crm/chatbot-builder",
         author: "Marketing Team"
     },
     {
@@ -42,7 +42,7 @@ const articlesData = [
         field: "accounting",
         date: "2024-10-20",
         excerpt: "Understanding how machine learning algorithms are detecting fraudulent activities in real-time, protecting businesses from financial losses and compliance issues.",
-        url: "#",
+        url: "https://www.ey.com/en_gl/insights/assurance/how-ai-and-analytics-are-transforming-fraud-detection",
         author: "Accounting Team"
     },
     {
@@ -51,7 +51,7 @@ const articlesData = [
         field: "finance",
         date: "2024-10-15",
         excerpt: "Examine how AI-powered algorithmic trading is dominating modern stock markets, executing trades at lightning speed based on complex market analysis.",
-        url: "#",
+        url: "https://www.investopedia.com/articles/active-trading/101014/basics-algorithmic-trading-concepts-and-examples.asp",
         author: "Finance Team"
     }
 ];
@@ -127,6 +127,8 @@ function createArticleCard(article) {
     link.href = article.url;
     link.className = 'article-link';
     link.textContent = 'Read More';
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
 
     card.appendChild(fieldTag);
     card.appendChild(title);
